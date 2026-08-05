@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Daryl Hymel - Temperature Conversion</string>
+    <string name="txt_title">Temperature Conversion</string>
+    <string name="img_description">Thermometer Image</string>
+    <string name="hint">Temperature to Convert</string>
+    <string name="rad_f_to_c">Fahrenheit to Celsius</string>
+    <string name="rad_c_to_f">Celsius to Fahrenheit</string>
+    <string name="btn_convert">Convert Temperature</string>
+</resources>
